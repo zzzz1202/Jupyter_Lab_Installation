@@ -26,8 +26,9 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 同学，你好👏欢迎来到吴枫的案例分享。
-          <audio src="https://res.pandateacher.com/TAGFM8M31670415171889.m4a" controls/>
-        - 今天，我们会花大概15分钟的时间进行 Jupyter Lab 的安装。
+          <audio src="https://res.pandateacher.com/V8AW1XH31669688182658.mp4" controls/>
+        - 今天我们要学习的是怎么安装以及使用 Jupyter Lab 
+        - 在开始学习之前，先简单介绍一下 Jupyter Lab，Let's Go！
   - 大纲:
       标题: 一、案例背景
       等级: 1
@@ -46,15 +47,35 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - Jupyter 有两款非常强大的**交互式 Python 开发工具**，它们就是 Jupyter Notebook 和 Jupyter Lab。
+      - Jupyter 有两款非常强大的**交互式 Python 开发工具**，分别是 Jupyter Notebook 和 Jupyter Lab。
   - 图片:
       地址: https://res.pandateacher.com/IXC6UVIU1672305054575.png
   - 发言:
       谁: 吴枫
       说:
-      - 它们的区别在于，Jupyter Notebook 只包含一个文件浏览器和一个（笔记本）编辑器视图。
-      - 但是 Jupyter Lab 具有**可扩展的模块化体系结构**。
-      - 今天我们要安装和使用的就是 Jupyter Lab。
+      - JupyterLab 是 Jupyter 团队为 Jupyter 项目开发的下一代基于 Web 的界面。相对于 Jupyter Notebook，它的集成性更强，更灵活并且更易扩展。
+      - 简单的说，Jupyter lab 是以前 Jupyter Notebook 的超级升级版。
+      - 如果说 Jupyter Notebook 像是一个交互式的笔记本，那么 Jupyter Lab 更像是一个交互式的 VSCode。
+      - 另外，Jupyter Lab 非常强大的一点是，你可以将它部署在云服务器，不管是电脑、平板还是手机，都只需一个浏览器，即可远程访问使用。
+      - 你之前有使用过 Jupyter 吗？
+  - 单选:
+      选项:
+      - 有，以前使用过。
+      - 没有，这是第一次接触。
+  - 匹配:
+    - 模式: 有，以前使用过。
+      内容: 
+        - 发言:
+            谁: 吴枫
+            说: 
+            - 很棒👏相信今天的内容对你来说小菜一碟~
+    - 模式: 没有，这是第一次接触。
+      内容: 
+        - 发言:
+            谁: 吴枫
+            说: 
+            - 没关系！我们今天一起来认识一下，下面我们先通过几张图片来简单了解一下 Jupyter lab👇
+
   - 图片:
       地址: https://res.pandateacher.com/DSSF91QL1672305451981.png
   - 发言:
@@ -63,10 +84,7 @@ $schema: Dialog
       - 与编辑器不同的是，它在**浏览器**上提供了一个环境，使用户可以在其中**记录和运行代码**，并**可视化**查看输出结果。
   - 图片:
       地址: https://res.pandateacher.com/IL21SOKK1672301748138.png
-  - 发言:
-      谁: 吴枫
-      说:
-      - 同时，相较于【编辑器】，Jupyter Lab 拥有着它独特的优点，充满了创新性。
+
   - 大纲:
       标题: 1. 资源整合
       等级: 2
@@ -84,9 +102,15 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-       - Jupyter引进了 Cell 的概念，每次实验可以只跑一小个 Cell 里的代码。
+       - Jupyter 引进了 Cell 的概念，每次可以只跑一小个 Cell 里的代码。
        - 这意味着，我们不需要再运行文件内的全部代码，省去了报错后面对大量代码的 debug 时间。
        - 只要**运行 Cell** 就能在下方看到运行结果，所见即所得。
+       名词解释:
+        - 名词: Cell
+          解释: 单元
+    
+
+        
   - 图片: 
       地址: https://res.pandateacher.com/2GN4CI7R1672306056983.png
   - 发言:
