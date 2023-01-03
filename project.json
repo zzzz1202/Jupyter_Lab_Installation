@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "Jupyter Lab 安装秘籍",
+  "description": "数据科学必备工具Jupyter Lab，手把手安装教程！",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "Jupyter Lab Installation",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/eNTKayhADgy-ILYgS6Ais.webp.png"
 }
