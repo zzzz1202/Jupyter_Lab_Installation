@@ -81,7 +81,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-       - 我们需要再次在搜索框输入【cmd】，打开终端。
+       - 我们需要再次打开搜索框输入【cmd】，打开终端。
   - 图片:
       地址: https://res.pandateacher.com/77WZBJ9M1672308624120.png
   - 发言:
